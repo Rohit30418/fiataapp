@@ -2155,7 +2155,7 @@ applyAppearance(S.theme);
 /* Keep preview sign-in on this device until the delegate explicitly logs out.
    Never store the one-time code or password in localStorage. */
 const FIATA_LOGIN_SESSION_KEY='fiata-login-session-v1';
-const FIATA_SESSION_TABS=['home','agenda','speakers','network','gallery','explore','profile'];
+const FIATA_SESSION_TABS=['home','agenda','speakers','network','gallery','explore','help','profile'];
 const FIATA_SESSION_NETWORK=['people','meetings','conns'];
 function saveLoginSession(){
   if(!S.user || !EVENTS.some(event=>event.id===S.eventId))return;
@@ -2386,6 +2386,7 @@ function view(){
   if(t){ const f=PV[t.n]; return f? f(t.p):''; }
   if(S.tab==='speakers') return tabFromDetail('speakers','Speakers');
   if(S.tab==='gallery') return tabFromDetail('gallery','Photo Gallery');
+  if(S.tab==='help') return tabFromDetail('help','Help');
   return ({home:homeV,agenda:agendaV,network:networkV,explore:exploreV,profile:profileV})[S.tab]();
 }
 function tabFromDetail(name,title){
@@ -2400,17 +2401,17 @@ function toast(m,kind='ok'){
 }
 const tabbed=(inner)=>`<div class="screen">${inner}${navV()}</div>`;
 function activeNavTab(){
-  const detailTabs={speaker:'speakers',speakers:'speakers',request:'network',gallery:'gallery',galleryFolder:'gallery',editProfile:'profile',agenda:'home',about:'home',vote:'home',sponsors:'home',help:'home'};
+  const detailTabs={speaker:'speakers',speakers:'speakers',request:'network',gallery:'home',galleryFolder:'home',editProfile:'profile',agenda:'home',about:'home',vote:'home',sponsors:'home',help:'help'};
   for(let i=S.stack.length-1;i>=0;i--){
     const route=S.stack[i].n;
     if(Object.prototype.hasOwnProperty.call(detailTabs,route))return detailTabs[route];
   }
-  return ['home','speakers','network','gallery','profile'].includes(S.tab)?S.tab:'home';
+  return ['home','speakers','network','help','profile'].includes(S.tab)?S.tab:'home';
 }
 function navV(){
   const selected=activeNavTab();
   // Each destination appears once; Agenda lives in the Home event menu.
-  const T=[['home','home','Home'],['speakers','podium','Speakers'],['network','users','Network'],['gallery','image','Gallery'],['profile','user','Profile']];
+  const T=[['home','home','Home'],['speakers','podium','Speakers'],['network','users','Network'],['help','chat','Help'],['profile','user','Profile']];
   return `<nav class="bnav fiata-nav" aria-label="Main navigation"><svg class="fiata-nav-curve" viewBox="0 0 120 42" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M0 1 H13 C32 1 28 37 60 37 C92 37 88 1 107 1 H120"/></svg>${T.map(([k,icn,l])=>`<button class="bn ${selected===k?'on':''} ${k==='network'?'bn-network':''}" data-a="tab" data-p="${k}" aria-label="${l}" aria-current="${selected===k?'page':'false'}"><span class="bn-icon">${ic(icn,k==='network'?25:22,k==='network'?2:1.9)}</span><span class="bn-label">${l}</span></button>`).join('')}</nav>`;
 }
 const phdr=(title,right='',dk=false)=>`<header class="phdr ${dk?'dk':''}"><button class="ibtn" data-a="back" aria-label="Back">${ic('left',24,2)}</button><h2>${dk?'':esc(title)}</h2>${right}</header>`;
@@ -3216,7 +3217,6 @@ const splashT=setTimeout(()=>A.toEvents(),2200);
     const menus=[
       ['about','info','About Event','Overview, brochure & registration links','push'],
       ['sponsors','award','Sponsors & Partners','Event sponsors by category','push'],
-      ['help','chat','Help','Answers to common questions','push'],
        ...(voteMenuVisible()?[['vote','vote','Vote',votingConfig().status==='planned'?'Voting planned':'Event voting is live','push']]:[])
     ];
     return tabbed(`<div class="scroll home-scroll" data-k="home">
