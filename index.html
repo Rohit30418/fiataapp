@@ -4,18 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#092C4B">
+<meta name="color-scheme" content="light">
 <title>FIATA Events</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="FIATA Events">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--mid:#001a27;--navy:#001a27;--blue:#006f9e;--cyan:#0088c2;--bg:#F6F8FC;--card:#fff;--tx:#001a27;--tx2:#64748B;--tx3:#94A3B8;--bd:#E4EAF2;--ok:#16A34A;--warn:#D97706;--err:#DC2626;--ease:cubic-bezier(.2,.8,.2,1);--sh:0 1px 2px rgba(16,34,57,.04),0 4px 16px rgba(16,34,57,.06)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
-body{font-family:'Plus Jakarta Sans',Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#081424;color:var(--tx);-webkit-font-smoothing:antialiased;font-size:14px;line-height:1.45}
+body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#081424;color:var(--tx);-webkit-font-smoothing:antialiased;font-size:14px;line-height:1.45}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
 input,textarea{font:inherit;color:inherit}
 .ic{flex:none;display:block}
@@ -445,7 +446,7 @@ textarea.inp{height:auto;min-height:96px;padding:14px 16px;resize:none;line-heig
   --bd:#E7ECF3;--ok:#15803D;--warn:#BE7517;--err:#CF3445;
   --sh:0 2px 12px rgba(17,40,69,.045);
 }
-body{font-family:Inter,'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;font-size:14px;line-height:1.5;font-weight:400;letter-spacing:-.006em}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;font-size:14px;line-height:1.5;font-weight:400;letter-spacing:-.006em}
 .stage{gap:64px;padding:30px;background:radial-gradient(circle at 12% 20%,#fff 0,#F4F8FE 35%,transparent 58%),#EAF0F8}
 .side{color:var(--navy);width:300px}
 .side .k{color:#006f9e;font-size:11px;letter-spacing:.16em}
@@ -1454,7 +1455,7 @@ html[data-fiata-theme="dark"] .help-accordion-chevron{background:#203A50;color:#
   <style>
 /* Inlined from agenda-redesign.css: self-contained page */
 /* FIATA schedule refresh: clean date selector, cards and sponsor accordions */
-.agenda-scroll{background:#F7F8FA;color:#111827;font-family:'Plus Jakarta Sans',system-ui,sans-serif;overscroll-behavior-y:contain}
+.agenda-scroll{background:#F7F8FA;color:#111827;font-family:Inter,system-ui,sans-serif;overscroll-behavior-y:contain}
 .agenda-date-sticky{position:sticky;top:0;z-index:12;background:#F7F8FA;padding:12px 16px 10px;border-bottom:1px solid #ECEFF4}
 .agenda-month{font-size:12px;font-weight:700;color:#6B7280;margin:0 0 8px 2px}
 .agenda-day-row{display:flex;align-items:center;gap:4px;height:62px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity}
@@ -1479,7 +1480,7 @@ html[data-fiata-theme="dark"] .help-accordion-chevron{background:#203A50;color:#
 .agenda-sponsor-footer h2{font-size:14px;font-weight:650;color:#6B7280;margin-bottom:12px}
 .agenda-sponsor-logos{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .agenda-sponsor-logos img{width:78px;height:46px;padding:6px;object-fit:contain;background:#fff;border:1px solid #E9EDF2;border-radius:9px}
-.agenda-detail{padding:24px 20px 35px;background:#F7F8FA;color:#111827;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+.agenda-detail{padding:24px 20px 35px;background:#F7F8FA;color:#111827;font-family:Inter,system-ui,sans-serif}
 .agenda-detail h1{font-size:24px;font-weight:750;line-height:1.28;overflow-wrap:anywhere}
 .agenda-detail-time{font-size:14px;color:#6B7280;line-height:1.6;margin:13px 0 25px}
 .agenda-detail-box{margin-bottom:23px}.agenda-detail-box h2{font-size:13px;font-weight:700;color:#6B7280;margin-bottom:9px}.agenda-detail-box p{font-size:15px;color:#111827;line-height:1.65}
@@ -1693,10 +1694,7 @@ button:focus-visible,a:focus-visible{outline:2px solid #0088c2;outline-offset:2p
 }
 .home-feature-label,.home-promo-agenda .home-promo-kicker{color:#ffcf54;opacity:1}
 .home-action-card.primary .action-arrow{color:#ffb300}
-.home-discover-section .home-section-head h2::after{
-  content:"";display:inline-block;background:#ffb300;width:18px;height:3px;
-  vertical-align:middle;border-radius:2px;margin-left:8px
-}
+
 .sponsor-category-section .sponsor-category-heading{
   border-left:3px solid #ffb300;padding-left:10px
 }
@@ -1863,6 +1861,19 @@ html[data-fiata-theme="dark"] .screen > .bnav.fiata-nav .bn-network .bn-icon,htm
 .gallery-bulk-status small{font-size:11px;line-height:1.25;color:var(--tx2)}
 .gallery-bulk-bar .btn{flex:0 0 auto;width:auto;min-height:42px;padding:8px 14px;display:flex;align-items:center;gap:7px;font-size:12px}
 .gallery-bulk-bar .btn:disabled{opacity:.5}
+
+/* Approved FIATA typography, explicit appearance and sponsor navigation. */
+:root{color-scheme:only light;--font-body:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;--font-heading:"Neue Montreal",Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+html[data-fiata-theme="dark"]{color-scheme:only dark}
+body,button,input,textarea,select,.agenda-scroll,.agenda-detail{font-family:var(--font-body)}
+h1,h2,h3,h4,h5,h6,.ttl .t,.phdr .pt,.home-section-head h2,.home-menu-copy strong,.home-action-card strong,.gallery-folder-info strong{font-family:var(--font-heading)}
+/* Add licensed Neue Montreal @font-face sources here when supplied by FIATA. */
+.sponsor-dock{gap:5px;padding:0 7px}
+.sponsor-dock .sponsor-window{min-width:0;flex:1;scrollbar-width:none;touch-action:pan-x pan-y}
+.sponsor-dock .sponsor-arrow{flex:0 0 28px;width:28px;height:34px;display:grid;place-items:center;background:#f4f9fc;color:#006f9e;border:1px solid #dce8ef;border-radius:8px;padding:0}
+.sponsor-dock .sponsor-arrow:focus-visible{outline:2px solid #0077c8;outline-offset:2px}
+@media(max-width:370px){.sponsor-dock{gap:3px;padding:0 4px}.sponsor-dock .sponsor-arrow{width:26px;flex-basis:26px}.sponsor-dock-label{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.sponsor-window{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -1879,8 +1890,8 @@ html[data-fiata-theme="dark"] .screen > .bnav.fiata-nav .bn-network .bn-icon,htm
    Everything flagged demo:true is sample content for layout only.
    ===================================================================== */
 const EVENTS = [
-  { id:'wc26', name:'FIATA World Congress 2026', short:'World Congress 2026', status:'active', date:'6–9 October 2026', venue:'Milan, Italy', art:0 },
-  { id:'fic26', name:'FIC 2026 / FIATA RAMS', short:'FIATA RAMS 2026', status:'active', date:'25–27 November 2026', venue:'Cartagena, Colombia', art:1 },
+  { id:'wc26', name:'FIATA World Congress 2026', short:'World Congress 2026', status:'active', date:'6–9 October 2026', venue:'Milan, Italy', art:0, meetingStart:'2026-10-06', meetingOffset:'+02:00', votingStatus:'none' },
+  { id:'fic26', name:'FIC 2026 / FIATA RAMS', short:'FIATA RAMS 2026', status:'active', date:'25–27 November 2026', venue:'Cartagena, Colombia', art:1, meetingStart:'2026-11-25', meetingOffset:'-05:00', votingStatus:'none' },
 ];
 // Resource links for About Event — set url from source record.
 const RESOURCES = [
@@ -2088,7 +2099,58 @@ try{
   if(theme==='dark'||theme==='light')S.theme=theme;
   if(language)S.language=language;
 }catch(e){}
-document.documentElement.setAttribute('data-fiata-theme',S.theme);
+
+/* Local-only voting: configure localStorage 'fiata-voting-config:<eventId>'
+   with status, id, question, options, optional startsAt/endsAt ISO timestamps. */
+function localRead(key,fallback){try{const v=localStorage.getItem(key);return v===null?fallback:JSON.parse(v);}catch(e){return fallback;}}
+function localWrite(key,value){try{localStorage.setItem(key,JSON.stringify(value));return true;}catch(e){return false;}}
+function delegateScope(){return S.user?String(S.user.reg||S.user.em||S.user.n||'delegate').trim().toUpperCase():'guest';}
+function votingConfig(){
+  const event=ev(),raw=localRead('fiata-voting-config:'+event.id,null);
+  const c=raw&&typeof raw==='object'?raw:{};
+  let status=['planned','live'].includes(c.status)?c.status:(event.votingStatus||'none');
+  const start=Date.parse(c.startsAt),end=Date.parse(c.endsAt),now=Date.now();
+  if(Number.isFinite(end)&&now>=end)status='none';
+  else if(status==='live'&&Number.isFinite(start)&&now<start)status='planned';
+  else if(status==='planned'&&Number.isFinite(start)&&now>=start)status='live';
+  const valid=typeof c.question==='string'&&c.question.trim()&&Array.isArray(c.options)&&c.options.length>=2&&c.options.every(o=>typeof o==='string'&&o.trim());
+  if(status==='live'&&!valid)status='none';
+  return {status,id:String(c.id||'event-poll'),q:valid?c.question:'Voting details will be announced.',opts:valid?c.options:[],startsAt:Number.isFinite(start)?start:null};
+}
+let activeVoteKey='';
+function voteStorageKey(c){return 'fiata-vote:'+ev().id+':'+delegateScope()+':'+c.id;}
+function currentVote(c=votingConfig()){
+  const key=voteStorageKey(c);
+  if(key!==activeVoteKey){activeVoteKey=key;const saved=localRead(key,null);const sel=Number.isInteger(saved?.sel)&&saved.sel>=0&&saved.sel<c.opts.length?saved.sel:null;S.vote={sel,done:sel!==null,busy:false,err:''};}
+  return S.vote;
+}
+function voteMenuVisible(){return ['planned','live'].includes(votingConfig().status);}
+function meetingTimestamp(m,event=ev()){
+  if(!event.meetingStart||!Number.isInteger(m.day)||!/^\d{2}:\d{2}$/.test(m.time||''))return NaN;
+  const date=new Date(event.meetingStart+'T00:00:00Z');date.setUTCDate(date.getUTCDate()+m.day);
+  if(!Number.isFinite(date.getTime()))return NaN;
+  return Date.parse(date.toISOString().slice(0,10)+'T'+m.time+':00'+(event.meetingOffset||'Z'));
+}
+function sortHomeMeetings(meetings,now=Date.now(),event=ev()){
+  const time=m=>meetingTimestamp(m,event);
+  const priority=m=>Number.isFinite(time(m))&&time(m)>=now?(m.status==='accepted'?0:1):2;
+  return meetings.filter(m=>m.status!=='rejected').slice().sort((a,b)=>{const p=priority(a)-priority(b);if(p)return p;const ta=time(a),tb=time(b);if(!Number.isFinite(ta))return Number.isFinite(tb)?1:0;if(!Number.isFinite(tb))return -1;return priority(a)===2?tb-ta:ta-tb;});
+}
+function visibleMeetingNote(m){return m.note&&!(m.status!=='pending'&&m.note.trim()==='Please confirm your availability for this meeting.')?m.note:'';}
+const defaultNotifications=S.notifs.map(n=>({...n,read:false}));
+let notificationScopeKey='';
+function syncLocalNotifications(){
+  const key='fiata-notifications:'+String(S.eventId||'none')+':'+delegateScope();
+  if(key===notificationScopeKey)return;
+  notificationScopeKey=key;
+  const stored=localRead(key,null);
+  S.notifs=Array.isArray(stored)?stored.filter(n=>n&&typeof n.id==='string'&&typeof n.m==='string'&&Number.isFinite(n.t)).map(n=>({...n,read:n.read===true})):defaultNotifications.map(n=>({...n}));
+}
+function persistNotifications(){return notificationScopeKey&&localWrite(notificationScopeKey,S.notifs);}
+function markNotificationsRead(){syncLocalNotifications();S.notifs.forEach(n=>{n.read=true;});persistNotifications();}
+function applyAppearance(mode){document.documentElement.setAttribute('data-fiata-theme',mode);document.querySelector('meta[name="color-scheme"]')?.setAttribute('content',mode);}
+
+applyAppearance(S.theme);
 
 /* Keep preview sign-in on this device until the delegate explicitly logs out.
    Never store the one-time code or password in localStorage. */
@@ -2147,7 +2209,7 @@ window.addEventListener('storage',function(event){
    Chrome's optional on-device Translator supplements this dictionary on desktop. */
 const I18N_LOCALES=["en","hi","fr","es","ar","pt","zh-CN","de"];
 const I18N_ROWS=[["Home","होम","Accueil","Inicio","الرئيسية","Início","首页","Startseite"],["Events","इवेंट्स","Événements","Eventos","الفعاليات","Eventos","活动","Veranstaltungen"],["Active","सक्रिय","Actifs","Activos","النشطة","Ativos","进行中","Aktiv"],["Past","पिछले","Passés","Pasados","السابقة","Anteriores","往期","Vergangen"],["View event","इवेंट देखें","Voir l’événement","Ver evento","عرض الفعالية","Ver evento","查看活动","Event ansehen"],["Change Event","इवेंट बदलें","Changer d’événement","Cambiar evento","تغيير الفعالية","Mudar evento","切换活动","Event wechseln"],["SELECTED EVENT","चुना गया इवेंट","ÉVÉNEMENT SÉLECTIONNÉ","EVENTO SELECCIONADO","الفعالية المختارة","EVENTO SELECIONADO","已选活动","AUSGEWÄHLTES EVENT"],["YOUR EVENT","आपका इवेंट","VOTRE ÉVÉNEMENT","TU EVENTO","فعاليتك","SEU EVENTO","您的活动","IHR EVENT"],["Quick access","त्वरित लिंक","Accès rapide","Acceso rápido","وصول سريع","Acesso rápido","快捷入口","Schnellzugriff"],["Agenda","कार्यक्रम","Programme","Agenda","جدول الأعمال","Programação","日程","Programm"],["Sessions & schedule","सत्र और समय-सारणी","Sessions et horaires","Sesiones y horario","الجلسات والجدول","Sessões e horários","会议与日程","Sitzungen & Zeitplan"],["Find delegates","प्रतिनिधि खोजें","Trouver des délégués","Buscar delegados","البحث عن المشاركين","Encontrar participantes","查找代表","Teilnehmende finden"],["Connect & meet","जुड़ें और मिलें","Rencontrer et échanger","Conectar y reunirse","تواصل والتقِ","Conectar e reunir","交流与会面","Vernetzen & treffen"],["My meetings","मेरी बैठकें","Mes rendez-vous","Mis reuniones","اجتماعاتي","Minhas reuniões","我的会议","Meine Treffen"],["View all","सभी देखें","Tout voir","Ver todo","عرض الكل","Ver todos","查看全部","Alle anzeigen"],["See all","सभी देखें","Tout voir","Ver todo","عرض الكل","Ver todos","查看全部","Alle anzeigen"],["Explore the event","इवेंट की जानकारी","Explorer l’événement","Explorar el evento","استكشف الفعالية","Explorar o evento","探索活动","Event entdecken"],["About Event","इवेंट के बारे में","À propos de l’événement","Sobre el evento","حول الفعالية","Sobre o evento","关于活动","Über die Veranstaltung"],["Event info","इवेंट जानकारी","Infos événement","Información del evento","معلومات الفعالية","Informações do evento","活动信息","Event-Infos"],["Details & links","विवरण और लिंक","Détails et liens","Detalles y enlaces","التفاصيل والروابط","Detalhes e links","详情与链接","Details & Links"],["Gallery","गैलरी","Galerie","Galería","معرض الصور","Galeria","图库","Galerie"],["Photo Gallery","फोटो गैलरी","Galerie photo","Galería de fotos","معرض الصور","Galeria de fotos","照片库","Fotogalerie"],["Event moments","इवेंट की तस्वीरें","Moments de l’événement","Momentos del evento","لحظات الفعالية","Momentos do evento","活动精彩瞬间","Event-Momente"],["Speakers","वक्ता","Intervenants","Ponentes","المتحدثون","Palestrantes","演讲嘉宾","Referenten"],["Explore profiles","प्रोफाइल देखें","Voir les profils","Explorar perfiles","استكشف الملفات","Explorar perfis","浏览简介","Profile ansehen"],["Network","नेटवर्क","Réseau","Contactos","التواصل","Rede","人脉","Netzwerk"],["Delegates","प्रतिनिधि","Délégués","Delegados","المشاركون","Delegados","代表","Delegierte"],["1 × 1 Meetings","आमने-सामने बैठकें","Rencontres individuelles","Reuniones individuales","اجتماعات فردية","Reuniões individuais","一对一会议","Einzelgespräche"],["My Connection","मेरे संपर्क","Mes contacts","Mis contactos","جهات اتصالي","Meus contatos","我的联系人","Meine Kontakte"],["Saved delegates & contacts","सहेजे गए प्रतिनिधि और संपर्क","Délégués et contacts enregistrés","Delegados y contactos guardados","المشاركون وجهات الاتصال المحفوظة","Delegados e contatos salvos","已保存的代表与联系人","Gespeicherte Kontakte"],["Partners","साझेदार","Partenaires","Socios","الشركاء","Parceiros","合作伙伴","Partner"],["Sponsors & Partners","प्रायोजक और साझेदार","Sponsors et partenaires","Patrocinadores y socios","الرعاة والشركاء","Patrocinadores e parceiros","赞助商与合作伙伴","Sponsoren & Partner"],["Sponsors & more","प्रायोजक और अन्य","Sponsors et plus","Patrocinadores y más","الرعاة والمزيد","Patrocinadores e mais","赞助商及更多","Sponsoren & mehr"],["Our Partners","हमारे साझेदार","Nos partenaires","Nuestros socios","شركاؤنا","Nossos parceiros","合作伙伴","Unsere Partner"],["Profile","प्रोफाइल","Profil","Perfil","الملف الشخصي","Perfil","个人资料","Profil"],["Notifications","सूचनाएँ","Notifications","Notificaciones","الإشعارات","Notificações","通知","Benachrichtigungen"],["Vote","मतदान","Voter","Votar","التصويت","Votar","投票","Abstimmen"],["Participate in event polls","इवेंट मतदान में भाग लें","Participer aux sondages","Participa en encuestas","شارك في الاستطلاعات","Participe das enquetes","参与活动投票","An Umfragen teilnehmen"],["Help","सहायता","Aide","Ayuda","المساعدة","Ajuda","帮助","Hilfe"],["Help & FAQs","सहायता और सामान्य प्रश्न","Aide et FAQ","Ayuda y preguntas frecuentes","المساعدة والأسئلة الشائعة","Ajuda e perguntas","帮助与常见问题","Hilfe & FAQ"],["Answers to common questions","आम सवालों के जवाब","Réponses aux questions fréquentes","Respuestas a preguntas frecuentes","إجابات للأسئلة الشائعة","Respostas às dúvidas comuns","常见问题解答","Antworten auf häufige Fragen"],["App Preferences","ऐप सेटिंग्स","Préférences de l’application","Preferencias de la aplicación","إعدادات التطبيق","Preferências do aplicativo","应用偏好设置","App-Einstellungen"],["Language","भाषा","Langue","Idioma","اللغة","Idioma","语言","Sprache"],["Translate FIATA Events on this page","इसी पेज पर FIATA Events की भाषा बदलें","Traduire FIATA Events sur cette page","Traducir FIATA Events en esta página","ترجمة تطبيق FIATA في هذه الصفحة","Traduzir FIATA Events nesta página","在此页面翻译 FIATA Events","FIATA Events auf dieser Seite übersetzen"],["Display language","दिखाने की भाषा","Langue d’affichage","Idioma de visualización","لغة العرض","Idioma de exibição","显示语言","Anzeigesprache"],["Choose a language","भाषा चुनें","Choisir une langue","Elegir un idioma","اختر لغة","Escolher idioma","选择语言","Sprache wählen"],["Changes apply immediately without leaving the app.","ऐप छोड़े बिना भाषा तुरंत बदल जाएगी।","Les modifications s’appliquent sans quitter l’application.","Los cambios se aplican sin salir de la aplicación.","تُطبّق التغييرات فوراً دون مغادرة التطبيق.","As alterações são aplicadas sem sair do aplicativo.","无需离开应用即可立即切换。","Die Änderung wird sofort in der App übernommen."],["Appearance","दिखावट","Apparence","Apariencia","المظهر","Aparência","外观","Darstellung"],["Choose how the app looks on this device","इस डिवाइस पर ऐप की थीम चुनें","Choisissez l’apparence de l’application","Elige el aspecto de la aplicación","اختر مظهر التطبيق","Escolha a aparência do aplicativo","选择应用外观","Darstellung der App wählen"],["Light","लाइट","Clair","Claro","فاتح","Claro","浅色","Hell"],["Dark","डार्क","Sombre","Oscuro","داكن","Escuro","深色","Dunkel"],["Account","खाता","Compte","Cuenta","الحساب","Conta","账户","Konto"],["Logout","लॉग आउट","Déconnexion","Cerrar sesión","تسجيل الخروج","Sair","退出登录","Abmelden"],["Delete Account","खाता हटाएँ","Supprimer le compte","Eliminar cuenta","حذف الحساب","Excluir conta","删除账户","Konto löschen"],["Your digital event pass","आपका डिजिटल इवेंट पास","Votre pass numérique","Tu pase digital","بطاقة حضورك الرقمية","Seu passe digital","您的电子通行证","Ihr digitaler Event-Pass"],["Your Event Pass","आपका इवेंट पास","Votre pass événement","Tu pase del evento","بطاقة دخول الفعالية","Seu passe do evento","您的活动通行证","Ihr Event-Pass"],["Registration No.","पंजीकरण संख्या","N° d’inscription","N.º de registro","رقم التسجيل","Nº de inscrição","注册编号","Registrierungsnr."],["Contact Information","संपर्क जानकारी","Coordonnées","Información de contacto","معلومات الاتصال","Informações de contato","联系信息","Kontaktdaten"],["Email ID","ईमेल","Adresse e-mail","Correo electrónico","البريد الإلكتروني","E-mail","电子邮箱","E-Mail"],["Mobile Number","मोबाइल नंबर","Numéro de téléphone","Número de móvil","رقم الهاتف","Número de celular","手机号码","Mobilnummer"],["Country","देश","Pays","País","البلد","País","国家","Land"],["Search speakers","वक्ता खोजें","Rechercher des intervenants","Buscar ponentes","ابحث عن متحدثين","Buscar palestrantes","搜索演讲嘉宾","Referenten suchen"],["Search name or company","नाम या कंपनी खोजें","Rechercher un nom ou une entreprise","Buscar nombre o empresa","ابحث بالاسم أو الشركة","Buscar nome ou empresa","搜索姓名或公司","Name oder Unternehmen suchen"],["Search delegates","प्रतिनिधि खोजें","Rechercher des délégués","Buscar delegados","ابحث عن مشاركين","Buscar delegados","搜索代表","Delegierte suchen"],["Request Meeting","बैठक का अनुरोध","Demander un rendez-vous","Solicitar reunión","طلب اجتماع","Solicitar reunião","请求会议","Treffen anfragen"],["Meeting Date","बैठक की तारीख","Date du rendez-vous","Fecha de reunión","تاريخ الاجتماع","Data da reunião","会议日期","Treffendatum"],["Meeting Time","बैठक का समय","Heure du rendez-vous","Hora de reunión","وقت الاجتماع","Horário da reunião","会议时间","Uhrzeit"],["Select a date","तारीख चुनें","Choisir une date","Seleccionar fecha","اختر التاريخ","Selecionar data","选择日期","Datum wählen"],["Select a time","समय चुनें","Choisir une heure","Seleccionar hora","اختر الوقت","Selecionar horário","选择时间","Uhrzeit wählen"],["Meeting Location","बैठक का स्थान","Lieu du rendez-vous","Lugar de reunión","مكان الاجتماع","Local da reunião","会议地点","Treffpunkt"],["Choose a room or table","कमरा या टेबल चुनें","Choisir une salle ou une table","Elegir sala o mesa","اختر غرفة أو طاولة","Escolher sala ou mesa","选择会议室或桌号","Raum oder Tisch wählen"],["Rooms","कमरे","Salles","Salas","الغرف","Salas","会议室","Räume"],["Tables","टेबल","Tables","Mesas","الطاولات","Mesas","桌号","Tische"],["Message","संदेश","Message","Mensaje","رسالة","Mensagem","消息","Nachricht"],["Optional","वैकल्पिक","Facultatif","Opcional","اختياري","Opcional","选填","Optional"],["Available","उपलब्ध","Disponible","Disponible","متاح","Disponível","可用","Verfügbar"],["Unavailable","उपलब्ध नहीं","Indisponible","No disponible","غير متاح","Indisponível","不可用","Nicht verfügbar"],["Selected","चयनित","Sélectionné","Seleccionado","محدد","Selecionado","已选择","Ausgewählt"],["Email","ईमेल","E-mail","Correo","البريد الإلكتروني","E-mail","邮件","E-Mail"],["Accept","स्वीकार करें","Accepter","Aceptar","قبول","Aceitar","接受","Annehmen"],["Reject","अस्वीकार करें","Refuser","Rechazar","رفض","Recusar","拒绝","Ablehnen"],["Delete","हटाएँ","Supprimer","Eliminar","حذف","Excluir","删除","Löschen"],["Cancel","रद्द करें","Annuler","Cancelar","إلغاء","Cancelar","取消","Abbrechen"],["Clear","साफ करें","Effacer","Borrar","مسح","Limpar","清除","Löschen"],["Submit","भेजें","Envoyer","Enviar","إرسال","Enviar","提交","Absenden"],["Close","बंद करें","Fermer","Cerrar","إغلاق","Fechar","关闭","Schließen"],["Sign in","साइन इन","Se connecter","Iniciar sesión","تسجيل الدخول","Entrar","登录","Anmelden"],["Delegate Login","प्रतिनिधि लॉगिन","Connexion délégué","Acceso de delegado","دخول المشارك","Login do delegado","代表登录","Delegierten-Login"],["Registration number","पंजीकरण संख्या","Numéro d’inscription","Número de registro","رقم التسجيل","Número de inscrição","注册号","Registrierungsnummer"],["Enter registration number","पंजीकरण संख्या दर्ज करें","Saisir le numéro d’inscription","Introduce el número de registro","أدخل رقم التسجيل","Digite o número de inscrição","输入注册号","Registrierungsnummer eingeben"],["Continue","जारी रखें","Continuer","Continuar","متابعة","Continuar","继续","Weiter"],["Verification code","सत्यापन कोड","Code de vérification","Código de verificación","رمز التحقق","Código de verificação","验证码","Bestätigungscode"],["Sign in & continue","साइन इन करके आगे बढ़ें","Se connecter et continuer","Iniciar sesión y continuar","تسجيل الدخول والمتابعة","Entrar e continuar","登录并继续","Anmelden und weiter"],["Change registration number","पंजीकरण संख्या बदलें","Modifier le numéro d’inscription","Cambiar número de registro","تغيير رقم التسجيل","Alterar número de inscrição","更改注册号","Registrierungsnummer ändern"],["Request sent","अनुरोध भेज दिया गया","Demande envoyée","Solicitud enviada","تم إرسال الطلب","Solicitação enviada","请求已发送","Anfrage gesendet"],["Sending request…","अनुरोध भेजा जा रहा है…","Envoi de la demande…","Enviando solicitud…","جارٍ إرسال الطلب…","Enviando solicitação…","正在发送请求…","Anfrage wird gesendet…"],["Confirmation Pending","पुष्टि लंबित","Confirmation en attente","Confirmación pendiente","بانتظار التأكيد","Confirmação pendente","等待确认","Bestätigung ausstehend"],["Confirmation Accepted","पुष्ट","Confirmé","Confirmado","تم التأكيد","Confirmado","已确认","Bestätigt"],["No meetings scheduled","कोई बैठक तय नहीं","Aucun rendez-vous prévu","Sin reuniones programadas","لا اجتماعات مجدولة","Nenhuma reunião agendada","暂无已安排会议","Keine Treffen geplant"],["Sign in to view meetings","बैठकें देखने के लिए लॉगिन करें","Connectez-vous pour voir les rendez-vous","Inicia sesión para ver reuniones","سجّل الدخول لعرض الاجتماعات","Entre para ver reuniões","登录查看会议","Anmelden, um Treffen zu sehen"],["Meeting requests and confirmations","बैठक अनुरोध और पुष्टियाँ","Demandes et confirmations","Solicitudes y confirmaciones","طلبات الاجتماعات والتأكيدات","Solicitações e confirmações","会议请求与确认","Anfragen & Bestätigungen"],["Find a delegate to request a meeting","बैठक के लिए प्रतिनिधि खोजें","Trouver un délégué à rencontrer","Busca un delegado para reunirte","ابحث عن مشارك لطلب اجتماع","Encontre um delegado para reunião","查找代表并预约会议","Delegierte für ein Treffen suchen"],["No connections yet","अभी कोई संपर्क नहीं","Aucun contact pour le moment","Todavía no hay contactos","لا توجد جهات اتصال بعد","Ainda não há contatos","暂无联系人","Noch keine Kontakte"],["Browse Delegates","प्रतिनिधि देखें","Parcourir les délégués","Explorar delegados","تصفح المشاركين","Ver delegados","浏览代表","Delegierte durchsuchen"],["View Profile","प्रोफाइल देखें","Voir le profil","Ver perfil","عرض الملف الشخصي","Ver perfil","查看个人资料","Profil ansehen"],["Biography","परिचय","Biographie","Biografía","السيرة الذاتية","Biografia","个人简介","Biografie"],["Sessions","सत्र","Sessions","Sesiones","الجلسات","Sessões","场次","Sitzungen"],["Rated","रेटिंग दी","Noté","Calificado","تم التقييم","Avaliado","已评分","Bewertet"],["Rate","रेटिंग दें","Évaluer","Calificar","تقييم","Avaliar","评分","Bewerten"],["Rate Session","सत्र को रेटिंग दें","Évaluer la session","Calificar sesión","تقييم الجلسة","Avaliar sessão","评价会议","Sitzung bewerten"],["Feedback","प्रतिक्रिया","Avis","Comentarios","ملاحظات","Feedback","反馈","Feedback"],["Submit Rating","रेटिंग भेजें","Envoyer l’évaluation","Enviar calificación","إرسال التقييم","Enviar avaliação","提交评分","Bewertung absenden"],["No speakers match","कोई वक्ता नहीं मिला","Aucun intervenant trouvé","No se encontraron ponentes","لم يتم العثور على متحدثين","Nenhum palestrante encontrado","没有找到演讲嘉宾","Keine Referenten gefunden"],["Try a different name or company.","दूसरा नाम या कंपनी खोजें।","Essayez un autre nom ou une autre entreprise.","Prueba otro nombre o empresa.","جرّب اسماً أو شركة أخرى.","Tente outro nome ou empresa.","请尝试其他姓名或公司。","Versuchen Sie einen anderen Namen oder ein anderes Unternehmen."],["Photo unavailable","फोटो उपलब्ध नहीं","Photo indisponible","Foto no disponible","الصورة غير متاحة","Foto indisponível","照片不可用","Foto nicht verfügbar"],["Open original","मूल फोटो खोलें","Ouvrir l’original","Abrir original","فتح الصورة الأصلية","Abrir original","打开原图","Original öffnen"],["Share","शेयर करें","Partager","Compartir","مشاركة","Compartilhar","分享","Teilen"],["Load more photos","और फोटो देखें","Charger plus de photos","Cargar más fotos","تحميل المزيد من الصور","Carregar mais fotos","加载更多照片","Mehr Fotos laden"],["Help questions","सहायता प्रश्न","Questions d’aide","Preguntas de ayuda","أسئلة المساعدة","Perguntas de ajuda","帮助问题","Hilfefragen"],["Registration & Resources","पंजीकरण और संसाधन","Inscription et ressources","Registro y recursos","التسجيل والموارد","Inscrição e recursos","注册与资源","Registrierung & Ressourcen"],["Resources & Registration","संसाधन और पंजीकरण","Ressources et inscription","Recursos y registro","الموارد والتسجيل","Recursos e inscrição","资源与注册","Ressourcen & Anmeldung"],["About the Event","इवेंट के बारे में","À propos de l’événement","Sobre el evento","حول الفعالية","Sobre o evento","关于活动","Über die Veranstaltung"]];
-I18N_ROWS.push(...[["Quick Access","त्वरित लिंक","Accès rapide","Acceso rápido","وصول سريع","Acesso rápido","快捷入口","Schnellzugriff"],["Find Delegates","प्रतिनिधि खोजें","Trouver des délégués","Buscar delegados","البحث عن المشاركين","Encontrar delegados","查找代表","Delegierte finden"],["Overview, brochure & registration links","परिचय, ब्रोशर और पंजीकरण लिंक","Présentation, brochure et inscription","Resumen, folleto y registro","نظرة عامة والكتيب وروابط التسجيل","Visão geral, folheto e inscrição","概览、手册和注册链接","Überblick, Broschüre & Anmeldung"],["Take part in event polls","इवेंट मतदान में भाग लें","Participer aux sondages","Participa en las encuestas","شارك في استطلاعات الفعالية","Participe das enquetes","参与活动投票","An Event-Umfragen teilnehmen"],["Event sponsors by category","श्रेणीवार इवेंट प्रायोजक","Sponsors par catégorie","Patrocinadores por categoría","رعاة الفعالية حسب الفئة","Patrocinadores por categoria","按类别查看赞助商","Event-Sponsoren nach Kategorie"],["Sign in to view 1 × 1 meetings","बैठकें देखने के लिए लॉगिन करें","Connectez-vous pour voir les rencontres individuelles","Inicia sesión para ver reuniones individuales","سجّل الدخول لعرض الاجتماعات الفردية","Entre para ver reuniões individuais","登录查看一对一会议","Für Einzelgespräche anmelden"],["Your requests, confirmations and latest meetings","आपके अनुरोध, पुष्टियाँ और हाल की बैठकें","Vos demandes, confirmations et dernières rencontres","Tus solicitudes, confirmaciones y últimas reuniones","طلباتك وتأكيداتك وآخر اجتماعاتك","Suas solicitações, confirmações e últimas reuniões","您的请求、确认和最近会议","Ihre Anfragen, Bestätigungen und letzten Treffen"],["Swipe for more · Latest first","और देखने के लिए स्वाइप करें · नवीनतम पहले","Balayez pour voir plus · Les plus récents d’abord","Desliza para ver más · Más recientes primero","اسحب للمزيد · الأحدث أولاً","Deslize para mais · Mais recentes primeiro","滑动查看更多 · 最新优先","Wischen für mehr · Neueste zuerst"],["Meeting with","बैठक इनके साथ","Rendez-vous avec","Reunión con","اجتماع مع","Reunião com","与其会面","Treffen mit"],["Choose a suitable date and time for your meeting.","अपनी बैठक के लिए तारीख और समय चुनें।","Choisissez une date et une heure pour votre rendez-vous.","Elige fecha y hora para tu reunión.","اختر تاريخاً ووقتاً مناسبين لاجتماعك.","Escolha uma data e horário para sua reunião.","请选择合适的会议日期和时间。","Wählen Sie Datum und Uhrzeit für Ihr Treffen."],["Choose a date and time to see available locations","उपलब्ध स्थान देखने के लिए तारीख और समय चुनें","Choisissez une date et une heure pour voir les lieux disponibles","Elige fecha y hora para ver lugares disponibles","اختر التاريخ والوقت لعرض الأماكن المتاحة","Escolha data e horário para ver locais disponíveis","选择日期和时间以查看可用地点","Datum und Uhrzeit wählen, um Orte zu sehen"],["Meeting with","बैठक इनके साथ","Rendez-vous avec","Reunión con","اجتماع مع","Reunião com","与其会面","Treffen mit"],["Sessions by day, rooms, speakers & ratings","दिन, कमरे, वक्ता और रेटिंग के अनुसार सत्र","Sessions par jour, salle, intervenant et évaluation","Sesiones por día, sala, ponente y valoración","الجلسات حسب اليوم والغرفة والمتحدث والتقييم","Sessões por dia, sala, palestrante e avaliação","按日期、会议室、嘉宾及评分查看会议","Sitzungen nach Tag, Raum, Vortragenden und Bewertung"],["View your 1 × 1 meeting requests and confirmations.","अपने आमने-सामने बैठक अनुरोध और पुष्टियाँ देखें।","Consultez vos demandes et confirmations de rendez-vous.","Consulta tus solicitudes y confirmaciones de reuniones.","عرض طلبات الاجتماعات الفردية والتأكيدات.","Veja solicitações e confirmações de reuniões.","查看您的一对一会议请求和确认。","Sehen Sie Ihre Anfragen und Bestätigungen."],["Your connected delegates appear here.","आपके जुड़े प्रतिनिधि यहाँ दिखाई देंगे।","Vos délégués enregistrés apparaîtront ici.","Aquí aparecen tus delegados conectados.","سيظهر المشاركون المرتبطون بك هنا.","Seus delegados conectados aparecerão aqui.","您已建立联系的代表会显示在这里。","Ihre Kontakte erscheinen hier."],["No connections yet","अभी कोई संपर्क नहीं","Aucun contact pour le moment","Todavía no hay contactos","لا توجد جهات اتصال بعد","Ainda não há contatos","暂无联系人","Noch keine Kontakte"],["Find delegates in Network to build your connections.","संपर्क जोड़ने के लिए नेटवर्क में प्रतिनिधि खोजें।","Trouvez des délégués dans Réseau pour créer des contacts.","Busca delegados en Contactos para conectar.","ابحث عن المشاركين في قسم التواصل لإضافة جهات اتصال.","Encontre delegados em Rede para criar conexões.","在“人脉”中查找代表并建立联系。","Finden Sie Delegierte im Netzwerk und knüpfen Sie Kontakte."],["How do I find delegates?","मैं प्रतिनिधि कैसे खोजूँ?","Comment trouver des délégués ?","¿Cómo encuentro delegados?","كيف أبحث عن المشاركين؟","Como encontro delegados?","如何查找代表？","Wie finde ich Delegierte?"],["Open Network and choose Delegates. Search by name or company, then open a delegate profile to view available actions.","नेटवर्क खोलें और प्रतिनिधि चुनें। नाम या कंपनी से खोजें, फिर उपलब्ध विकल्प देखने के लिए प्रतिनिधि की प्रोफाइल खोलें।","Ouvrez Réseau puis Délégués. Recherchez par nom ou société et ouvrez un profil pour voir les actions disponibles.","Abre Contactos y selecciona Delegados. Busca por nombre o empresa y abre el perfil para ver las opciones.","افتح التواصل ثم المشاركين. ابحث بالاسم أو الشركة وافتح ملف أحد المشاركين لعرض الإجراءات المتاحة.","Abra Rede e escolha Delegados. Pesquise por nome ou empresa e abra o perfil para ver as ações disponíveis.","打开“人脉”并选择“代表”。按姓名或公司搜索，再打开代表资料查看可用操作。","Öffnen Sie Netzwerk und wählen Sie Delegierte. Suchen Sie nach Namen oder Firma und öffnen Sie das Profil für weitere Aktionen."],["How do I request a 1 × 1 meeting?","मैं आमने-सामने बैठक कैसे माँगूँ?","Comment demander un rendez-vous individuel ?","¿Cómo solicito una reunión individual?","كيف أطلب اجتماعاً فردياً؟","Como solicito uma reunião individual?","如何预约一对一会议？","Wie frage ich ein Einzelgespräch an?"],["Go to Network → Delegates, select a person and tap Request Meeting. Choose an event date, time and a room or table, then submit.","नेटवर्क → प्रतिनिधि में जाएँ, व्यक्ति चुनें और बैठक का अनुरोध दबाएँ। तारीख, समय और कमरा या टेबल चुनकर अनुरोध भेजें।","Allez dans Réseau → Délégués, sélectionnez une personne puis Demander un rendez-vous. Choisissez la date, l’heure et une salle ou table, puis envoyez.","Ve a Contactos → Delegados, elige una persona y pulsa Solicitar reunión. Selecciona fecha, hora, sala o mesa y envía la solicitud.","انتقل إلى التواصل ← المشاركون، واختر شخصاً ثم اضغط طلب اجتماع. حدد التاريخ والوقت والغرفة أو الطاولة ثم أرسل الطلب.","Vá a Rede → Delegados, selecione uma pessoa e toque em Solicitar reunião. Escolha data, horário e sala ou mesa e envie.","进入“人脉”→“代表”，选择联系人并点击“请求会议”。选择日期、时间、会议室或桌号，然后提交。","Gehen Sie zu Netzwerk → Delegierte, wählen Sie eine Person und klicken Sie auf Treffen anfragen. Wählen Sie Datum, Uhrzeit und Raum oder Tisch und senden Sie die Anfrage."],["Where can I manage meetings?","मैं अपनी बैठकें कहाँ संभाल सकता हूँ?","Où gérer mes rendez-vous ?","¿Dónde gestiono mis reuniones?","أين يمكنني إدارة اجتماعاتي؟","Onde gerencio minhas reuniões?","在哪里管理会议？","Wo verwalte ich meine Treffen?"],["Open Network → 1 × 1 Meetings. Incoming requests have Accept and Reject actions; outgoing requests have Delete.","नेटवर्क → आमने-सामने बैठकें खोलें। मिले अनुरोधों को स्वीकार या अस्वीकार करें; भेजे गए अनुरोध हटाए जा सकते हैं।","Ouvrez Réseau → Rencontres individuelles. Acceptez ou refusez les demandes reçues ; les demandes envoyées peuvent être supprimées.","Abre Contactos → Reuniones individuales. Acepta o rechaza las solicitudes recibidas; las enviadas se pueden eliminar.","افتح التواصل ← الاجتماعات الفردية. يمكنك قبول الطلبات الواردة أو رفضها، وحذف الطلبات الصادرة.","Abra Rede → Reuniões individuais. Aceite ou recuse pedidos recebidos; pedidos enviados podem ser excluídos.","打开“人脉”→“一对一会议”。收到的请求可接受或拒绝，发出的请求可删除。","Öffnen Sie Netzwerk → Einzelgespräche. Eingehende Anfragen können angenommen oder abgelehnt, gesendete gelöscht werden."],["Where are my connections?","मेरे संपर्क कहाँ हैं?","Où sont mes contacts ?","¿Dónde están mis contactos?","أين أجد جهات اتصالي؟","Onde estão meus contatos?","在哪里查看联系人？","Wo finde ich meine Kontakte?"],["Choose Network → My Connection to see saved delegates. You can email them, request a meeting or remove a connection.","सहेजे गए प्रतिनिधि देखने के लिए नेटवर्क → मेरे संपर्क खोलें। आप ईमेल भेज सकते हैं, बैठक माँग सकते हैं या संपर्क हटा सकते हैं।","Choisissez Réseau → Mes contacts. Vous pouvez leur écrire, demander un rendez-vous ou supprimer un contact.","Selecciona Contactos → Mis contactos. Puedes enviar correos, solicitar reuniones o eliminar contactos.","اختر التواصل ← جهات اتصالي لعرض المشاركين المحفوظين. يمكنك مراسلتهم أو طلب اجتماع أو حذف جهة اتصال.","Escolha Rede → Meus contatos. Você pode enviar e-mail, solicitar reunião ou remover um contato.","选择“人脉”→“我的联系人”。您可以发送邮件、请求会议或删除联系人。","Wählen Sie Netzwerk → Meine Kontakte. Sie können E-Mails senden, Treffen anfragen oder Kontakte entfernen."],["How do I find my agenda?","मैं कार्यक्रम कहाँ देखूँ?","Où trouver mon programme ?","¿Dónde encuentro mi agenda?","كيف أجد جدول أعمالي؟","Como encontro minha programação?","如何查看我的日程？","Wo finde ich mein Programm?"],["On Home, tap Explore Agenda to browse sessions by date and view session details.","होम पर कार्यक्रम खोलें। तारीख के अनुसार सत्र और उनका विवरण देखें।","Sur Accueil, ouvrez Programme pour parcourir les sessions par date et consulter leurs détails.","En Inicio, abre Agenda para ver las sesiones por fecha y sus detalles.","من الرئيسية، افتح جدول الأعمال لتصفح الجلسات حسب التاريخ والاطلاع على التفاصيل.","Na página inicial, abra Programação para ver as sessões por data e seus detalhes.","在首页打开“日程”，按日期浏览会议并查看详情。","Öffnen Sie auf der Startseite Programm, um Sitzungen nach Datum und Details zu sehen."],["Where is my event pass?","मेरा इवेंट पास कहाँ है?","Où est mon pass événement ?","¿Dónde está mi pase del evento?","أين بطاقة دخول الفعالية؟","Onde está meu passe do evento?","在哪里查看活动通行证？","Wo finde ich meinen Event-Pass?"],["After signing in, select Profile in the bottom navigation to see your registration details and preview pass.","लॉगिन के बाद नीचे की पट्टी में प्रोफाइल चुनें। वहाँ पंजीकरण विवरण और पास का पूर्वावलोकन मिलेगा।","Après connexion, ouvrez Profil dans le menu du bas pour voir votre inscription et l’aperçu du pass.","Tras iniciar sesión, selecciona Perfil en el menú inferior para ver tus datos y la vista previa del pase.","بعد تسجيل الدخول، اختر الملف الشخصي من القائمة السفلية لعرض تفاصيل تسجيلك ومعاينة البطاقة.","Após entrar, selecione Perfil no menu inferior para ver seus dados e a prévia do passe.","登录后，在底部导航选择“个人资料”，查看注册信息和通行证预览。","Wählen Sie nach der Anmeldung unten Profil, um Ihre Anmeldedaten und die Pass-Vorschau zu sehen."],["How do I change events?","मैं इवेंट कैसे बदलूँ?","Comment changer d’événement ?","¿Cómo cambio de evento?","كيف أغيّر الفعالية؟","Como altero o evento?","如何切换活动？","Wie wechsle ich das Event?"],["On the Home page, tap Change Event to return to the event list.","होम पर इवेंट बदलें दबाएँ। आप इवेंट सूची पर पहुँच जाएँगे।","Sur Accueil, appuyez sur Changer d’événement pour revenir à la liste.","En Inicio, pulsa Cambiar evento para volver a la lista de eventos.","من الرئيسية، اضغط تغيير الفعالية للعودة إلى قائمة الفعاليات.","Na página inicial, toque em Mudar evento para voltar à lista.","在首页点击“切换活动”，返回活动列表。","Tippen Sie auf der Startseite auf Event wechseln, um zur Eventliste zurückzukehren."]]);
+I18N_ROWS.push(...[["Quick Access","त्वरित लिंक","Accès rapide","Acceso rápido","وصول سريع","Acesso rápido","快捷入口","Schnellzugriff"],["Find Delegates","प्रतिनिधि खोजें","Trouver des délégués","Buscar delegados","البحث عن المشاركين","Encontrar delegados","查找代表","Delegierte finden"],["Overview, brochure & registration links","परिचय, ब्रोशर और पंजीकरण लिंक","Présentation, brochure et inscription","Resumen, folleto y registro","نظرة عامة والكتيب وروابط التسجيل","Visão geral, folheto e inscrição","概览、手册和注册链接","Überblick, Broschüre & Anmeldung"],["Take part in event polls","इवेंट मतदान में भाग लें","Participer aux sondages","Participa en las encuestas","شارك في استطلاعات الفعالية","Participe das enquetes","参与活动投票","An Event-Umfragen teilnehmen"],["Event sponsors by category","श्रेणीवार इवेंट प्रायोजक","Sponsors par catégorie","Patrocinadores por categoría","رعاة الفعالية حسب الفئة","Patrocinadores por categoria","按类别查看赞助商","Event-Sponsoren nach Kategorie"],["Sign in to view 1 × 1 meetings","बैठकें देखने के लिए लॉगिन करें","Connectez-vous pour voir les rencontres individuelles","Inicia sesión para ver reuniones individuales","سجّل الدخول لعرض الاجتماعات الفردية","Entre para ver reuniões individuais","登录查看一对一会议","Für Einzelgespräche anmelden"],["Your requests, confirmations and latest meetings","आपके अनुरोध, पुष्टियाँ और हाल की बैठकें","Vos demandes, confirmations et dernières rencontres","Tus solicitudes, confirmaciones y últimas reuniones","طلباتك وتأكيداتك وآخر اجتماعاتك","Suas solicitações, confirmações e últimas reuniões","您的请求、确认和最近会议","Ihre Anfragen, Bestätigungen und letzten Treffen"],["Swipe for more · Upcoming meetings first","और देखने के लिए स्वाइप करें · नवीनतम पहले","Balayez pour voir plus · Les plus récents d’abord","Desliza para ver más · Más recientes primero","اسحب للمزيد · الأحدث أولاً","Deslize para mais · Mais recentes primeiro","滑动查看更多 · 最新优先","Wischen für mehr · Neueste zuerst"],["Meeting with","बैठक इनके साथ","Rendez-vous avec","Reunión con","اجتماع مع","Reunião com","与其会面","Treffen mit"],["Choose a suitable date and time for your meeting.","अपनी बैठक के लिए तारीख और समय चुनें।","Choisissez une date et une heure pour votre rendez-vous.","Elige fecha y hora para tu reunión.","اختر تاريخاً ووقتاً مناسبين لاجتماعك.","Escolha uma data e horário para sua reunião.","请选择合适的会议日期和时间。","Wählen Sie Datum und Uhrzeit für Ihr Treffen."],["Choose a date and time to see available locations","उपलब्ध स्थान देखने के लिए तारीख और समय चुनें","Choisissez une date et une heure pour voir les lieux disponibles","Elige fecha y hora para ver lugares disponibles","اختر التاريخ والوقت لعرض الأماكن المتاحة","Escolha data e horário para ver locais disponíveis","选择日期和时间以查看可用地点","Datum und Uhrzeit wählen, um Orte zu sehen"],["Meeting with","बैठक इनके साथ","Rendez-vous avec","Reunión con","اجتماع مع","Reunião com","与其会面","Treffen mit"],["Sessions by day, rooms, speakers & ratings","दिन, कमरे, वक्ता और रेटिंग के अनुसार सत्र","Sessions par jour, salle, intervenant et évaluation","Sesiones por día, sala, ponente y valoración","الجلسات حسب اليوم والغرفة والمتحدث والتقييم","Sessões por dia, sala, palestrante e avaliação","按日期、会议室、嘉宾及评分查看会议","Sitzungen nach Tag, Raum, Vortragenden und Bewertung"],["View your 1 × 1 meeting requests and confirmations.","अपने आमने-सामने बैठक अनुरोध और पुष्टियाँ देखें।","Consultez vos demandes et confirmations de rendez-vous.","Consulta tus solicitudes y confirmaciones de reuniones.","عرض طلبات الاجتماعات الفردية والتأكيدات.","Veja solicitações e confirmações de reuniões.","查看您的一对一会议请求和确认。","Sehen Sie Ihre Anfragen und Bestätigungen."],["Your connected delegates appear here.","आपके जुड़े प्रतिनिधि यहाँ दिखाई देंगे।","Vos délégués enregistrés apparaîtront ici.","Aquí aparecen tus delegados conectados.","سيظهر المشاركون المرتبطون بك هنا.","Seus delegados conectados aparecerão aqui.","您已建立联系的代表会显示在这里。","Ihre Kontakte erscheinen hier."],["No connections yet","अभी कोई संपर्क नहीं","Aucun contact pour le moment","Todavía no hay contactos","لا توجد جهات اتصال بعد","Ainda não há contatos","暂无联系人","Noch keine Kontakte"],["Find delegates in Network to build your connections.","संपर्क जोड़ने के लिए नेटवर्क में प्रतिनिधि खोजें।","Trouvez des délégués dans Réseau pour créer des contacts.","Busca delegados en Contactos para conectar.","ابحث عن المشاركين في قسم التواصل لإضافة جهات اتصال.","Encontre delegados em Rede para criar conexões.","在“人脉”中查找代表并建立联系。","Finden Sie Delegierte im Netzwerk und knüpfen Sie Kontakte."],["How do I find delegates?","मैं प्रतिनिधि कैसे खोजूँ?","Comment trouver des délégués ?","¿Cómo encuentro delegados?","كيف أبحث عن المشاركين؟","Como encontro delegados?","如何查找代表？","Wie finde ich Delegierte?"],["Open Network and choose Delegates. Search by name or company, then open a delegate profile to view available actions.","नेटवर्क खोलें और प्रतिनिधि चुनें। नाम या कंपनी से खोजें, फिर उपलब्ध विकल्प देखने के लिए प्रतिनिधि की प्रोफाइल खोलें।","Ouvrez Réseau puis Délégués. Recherchez par nom ou société et ouvrez un profil pour voir les actions disponibles.","Abre Contactos y selecciona Delegados. Busca por nombre o empresa y abre el perfil para ver las opciones.","افتح التواصل ثم المشاركين. ابحث بالاسم أو الشركة وافتح ملف أحد المشاركين لعرض الإجراءات المتاحة.","Abra Rede e escolha Delegados. Pesquise por nome ou empresa e abra o perfil para ver as ações disponíveis.","打开“人脉”并选择“代表”。按姓名或公司搜索，再打开代表资料查看可用操作。","Öffnen Sie Netzwerk und wählen Sie Delegierte. Suchen Sie nach Namen oder Firma und öffnen Sie das Profil für weitere Aktionen."],["How do I request a 1 × 1 meeting?","मैं आमने-सामने बैठक कैसे माँगूँ?","Comment demander un rendez-vous individuel ?","¿Cómo solicito una reunión individual?","كيف أطلب اجتماعاً فردياً؟","Como solicito uma reunião individual?","如何预约一对一会议？","Wie frage ich ein Einzelgespräch an?"],["Go to Network → Delegates, select a person and tap Request Meeting. Choose an event date, time and a room or table, then submit.","नेटवर्क → प्रतिनिधि में जाएँ, व्यक्ति चुनें और बैठक का अनुरोध दबाएँ। तारीख, समय और कमरा या टेबल चुनकर अनुरोध भेजें।","Allez dans Réseau → Délégués, sélectionnez une personne puis Demander un rendez-vous. Choisissez la date, l’heure et une salle ou table, puis envoyez.","Ve a Contactos → Delegados, elige una persona y pulsa Solicitar reunión. Selecciona fecha, hora, sala o mesa y envía la solicitud.","انتقل إلى التواصل ← المشاركون، واختر شخصاً ثم اضغط طلب اجتماع. حدد التاريخ والوقت والغرفة أو الطاولة ثم أرسل الطلب.","Vá a Rede → Delegados, selecione uma pessoa e toque em Solicitar reunião. Escolha data, horário e sala ou mesa e envie.","进入“人脉”→“代表”，选择联系人并点击“请求会议”。选择日期、时间、会议室或桌号，然后提交。","Gehen Sie zu Netzwerk → Delegierte, wählen Sie eine Person und klicken Sie auf Treffen anfragen. Wählen Sie Datum, Uhrzeit und Raum oder Tisch und senden Sie die Anfrage."],["Where can I manage meetings?","मैं अपनी बैठकें कहाँ संभाल सकता हूँ?","Où gérer mes rendez-vous ?","¿Dónde gestiono mis reuniones?","أين يمكنني إدارة اجتماعاتي؟","Onde gerencio minhas reuniões?","在哪里管理会议？","Wo verwalte ich meine Treffen?"],["Open Network → 1 × 1 Meetings. Incoming requests have Accept and Reject actions; outgoing requests have Delete.","नेटवर्क → आमने-सामने बैठकें खोलें। मिले अनुरोधों को स्वीकार या अस्वीकार करें; भेजे गए अनुरोध हटाए जा सकते हैं।","Ouvrez Réseau → Rencontres individuelles. Acceptez ou refusez les demandes reçues ; les demandes envoyées peuvent être supprimées.","Abre Contactos → Reuniones individuales. Acepta o rechaza las solicitudes recibidas; las enviadas se pueden eliminar.","افتح التواصل ← الاجتماعات الفردية. يمكنك قبول الطلبات الواردة أو رفضها، وحذف الطلبات الصادرة.","Abra Rede → Reuniões individuais. Aceite ou recuse pedidos recebidos; pedidos enviados podem ser excluídos.","打开“人脉”→“一对一会议”。收到的请求可接受或拒绝，发出的请求可删除。","Öffnen Sie Netzwerk → Einzelgespräche. Eingehende Anfragen können angenommen oder abgelehnt, gesendete gelöscht werden."],["Where are my connections?","मेरे संपर्क कहाँ हैं?","Où sont mes contacts ?","¿Dónde están mis contactos?","أين أجد جهات اتصالي؟","Onde estão meus contatos?","在哪里查看联系人？","Wo finde ich meine Kontakte?"],["Choose Network → My Connection to see saved delegates. You can email them, request a meeting or remove a connection.","सहेजे गए प्रतिनिधि देखने के लिए नेटवर्क → मेरे संपर्क खोलें। आप ईमेल भेज सकते हैं, बैठक माँग सकते हैं या संपर्क हटा सकते हैं।","Choisissez Réseau → Mes contacts. Vous pouvez leur écrire, demander un rendez-vous ou supprimer un contact.","Selecciona Contactos → Mis contactos. Puedes enviar correos, solicitar reuniones o eliminar contactos.","اختر التواصل ← جهات اتصالي لعرض المشاركين المحفوظين. يمكنك مراسلتهم أو طلب اجتماع أو حذف جهة اتصال.","Escolha Rede → Meus contatos. Você pode enviar e-mail, solicitar reunião ou remover um contato.","选择“人脉”→“我的联系人”。您可以发送邮件、请求会议或删除联系人。","Wählen Sie Netzwerk → Meine Kontakte. Sie können E-Mails senden, Treffen anfragen oder Kontakte entfernen."],["How do I find my agenda?","मैं कार्यक्रम कहाँ देखूँ?","Où trouver mon programme ?","¿Dónde encuentro mi agenda?","كيف أجد جدول أعمالي؟","Como encontro minha programação?","如何查看我的日程？","Wo finde ich mein Programm?"],["On Home, tap Explore Agenda to browse sessions by date and view session details.","होम पर कार्यक्रम खोलें। तारीख के अनुसार सत्र और उनका विवरण देखें।","Sur Accueil, ouvrez Programme pour parcourir les sessions par date et consulter leurs détails.","En Inicio, abre Agenda para ver las sesiones por fecha y sus detalles.","من الرئيسية، افتح جدول الأعمال لتصفح الجلسات حسب التاريخ والاطلاع على التفاصيل.","Na página inicial, abra Programação para ver as sessões por data e seus detalhes.","在首页打开“日程”，按日期浏览会议并查看详情。","Öffnen Sie auf der Startseite Programm, um Sitzungen nach Datum und Details zu sehen."],["Where is my event pass?","मेरा इवेंट पास कहाँ है?","Où est mon pass événement ?","¿Dónde está mi pase del evento?","أين بطاقة دخول الفعالية؟","Onde está meu passe do evento?","在哪里查看活动通行证？","Wo finde ich meinen Event-Pass?"],["After signing in, select Profile in the bottom navigation to see your registration details and preview pass.","लॉगिन के बाद नीचे की पट्टी में प्रोफाइल चुनें। वहाँ पंजीकरण विवरण और पास का पूर्वावलोकन मिलेगा।","Après connexion, ouvrez Profil dans le menu du bas pour voir votre inscription et l’aperçu du pass.","Tras iniciar sesión, selecciona Perfil en el menú inferior para ver tus datos y la vista previa del pase.","بعد تسجيل الدخول، اختر الملف الشخصي من القائمة السفلية لعرض تفاصيل تسجيلك ومعاينة البطاقة.","Após entrar, selecione Perfil no menu inferior para ver seus dados e a prévia do passe.","登录后，在底部导航选择“个人资料”，查看注册信息和通行证预览。","Wählen Sie nach der Anmeldung unten Profil, um Ihre Anmeldedaten und die Pass-Vorschau zu sehen."],["How do I change events?","मैं इवेंट कैसे बदलूँ?","Comment changer d’événement ?","¿Cómo cambio de evento?","كيف أغيّر الفعالية؟","Como altero o evento?","如何切换活动？","Wie wechsle ich das Event?"],["On the Home page, tap Change Event to return to the event list.","होम पर इवेंट बदलें दबाएँ। आप इवेंट सूची पर पहुँच जाएँगे।","Sur Accueil, appuyez sur Changer d’événement pour revenir à la liste.","En Inicio, pulsa Cambiar evento para volver a la lista de eventos.","من الرئيسية، اضغط تغيير الفعالية للعودة إلى قائمة الفعاليات.","Na página inicial, toque em Mudar evento para voltar à lista.","在首页点击“切换活动”，返回活动列表。","Tippen Sie auf der Startseite auf Event wechseln, um zur Eventliste zurückzukehren."]]);
 const I18N_MAP=Object.fromEntries(I18N_LOCALES.map((lang,j)=>[
  lang,new Map(I18N_ROWS.map(row=>[row[0].toLowerCase(),row[j]]))
 ]));
@@ -2228,6 +2290,7 @@ const $app=document.getElementById('app'), $dev=document.getElementById('device'
 let lastScreen='', lastSheet='';
 function screenKey(){ if(S.authOpen) return 'auth:login'; if(S.phase!=='app') return S.phase; const t=S.stack[S.stack.length-1]; return t? 'p:'+t.n+':'+(t.p||'') : 't:'+S.tab; }
 function render(anim){
+  syncLocalNotifications();
   // Remember the selected event and main page while signed in.
   if(S.user)saveLoginSession();
   const sk=screenKey(), shk=S.sheet?S.sheet.t+':'+(S.sheet.p||''):'';
@@ -2244,7 +2307,7 @@ function render(anim){
     }
   }
   // Keep page headers visible while the page body scrolls.
-  // Pin sponsor logos only on inner app screens, not the event list or Home dashboard.
+  // Pin sponsor logos on all event screens, including Home (not the event chooser).
   if(!S.authOpen && (S.phase==='app'||S.phase==='events')){
     const root=$app.querySelector('.screen');
     const pageScroll=root?.querySelector(':scope > .scroll');
@@ -2254,8 +2317,8 @@ function render(anim){
         root.insertBefore(header,pageScroll);
         root.classList.add('fixed-top-header');
       }
-      const isInnerPage=S.phase==='app' && (S.stack.length>0 || S.tab!=='home');
-      if(isInnerPage){
+      const isEventPage=S.phase==='app';
+      if(isEventPage){
         const sponsorContainer=document.createElement('div');
         sponsorContainer.className='fixed-sponsor-strip';
         sponsorContainer.innerHTML=sponsorStripV();
@@ -2378,7 +2441,7 @@ const metaPh=e=> e.date||e.venue ? `<span class="tiny">${esc([e.date,e.venue].fi
 
 function homeV(){
  const e=ev(),u=S.user;
- const mine=u?S.meetings.filter(m=>m.status!=='rejected').sort((a,b)=>a.day-b.day||a.time.localeCompare(b.time)):[];
+ const mine=u?sortHomeMeetings(S.meetings):[];
  const meetingPreview = !u
    ? `<button class="home-meeting-row press" data-a="goNet" data-p="meetings"><span class="meeting-icon">${ic('lock',20,1.9)}</span><span class="home-meeting-copy"><strong>Sign in to view meetings</strong><small>Meeting requests and confirmations</small></span><span class="more-arrow">${ic('right',19,2)}</span></button>`
    : mine.length ? mine.slice(0,1).map(m=>`<button class="home-meeting-row press" data-a="goNet" data-p="meetings"><span class="meeting-icon">${ic('calendar',20,1.9)}</span><span class="home-meeting-copy"><strong>${esc(mtgName(m))}</strong><small>${esc(DAYS[m.day]?.label||'Event day')} · ${esc(m.time)} · ${esc(m.loc)}</small></span>${stPill(m.status)}</button>`).join('')
@@ -2408,7 +2471,7 @@ function homeV(){
      <div class="home-action-grid">
        <button class="home-action-card primary press" data-a="tab" data-p="agenda"><div class="action-icon">${ic('calendar',23,1.9)}</div><span class="action-arrow">${ic('arrowUR',18,2)}</span><div><strong>Agenda</strong></div></button>
        <button class="home-action-card secondary press" data-a="goNet" data-p="people"><div class="action-icon">${ic('users',23,1.9)}</div><span class="action-arrow">${ic('arrowUR',18,2)}</span><div><strong>Find Delegates</strong></div></button>
-       <button class="home-action-card secondary press" data-a="push" data-p="vote" aria-label="Vote"><div class="action-icon">${ic('vote',23,1.9)}</div><span class="action-arrow">${ic('arrowUR',18,2)}</span><div><strong>Vote</strong></div></button>
+       <button class="home-action-card secondary press" data-a="tab" data-p="gallery" aria-label="Gallery"><div class="action-icon">${ic('image',23,1.9)}</div><span class="action-arrow">${ic('arrowUR',18,2)}</span><div><strong>Gallery</strong></div></button>
      </div>
    </section>
    <section class="home-meeting-section"><div class="home-section-head"><h2>My meetings</h2><button class="home-text-action" data-a="goNet" data-p="meetings">View all ${ic('right',15,2)}</button></div>
@@ -2498,7 +2561,7 @@ function meetCard(m){
    <div class="meeting-card-content"><div class="mtop">${av(a.n,44)}<div class="pm"><div class="dir">${m.dir==='in'?'Received':'Sent'}</div><div style="font-weight:700;font-size:15px">${esc(a.n)}</div><div class="tiny">${esc(a.c)}</div></div></div>
    <div style="margin-top:10px">${stPill(m.status)}</div>
    <div class="mgrid"><div><small>Date</small><b>${DAYS[m.day].label}</b></div><div><small>Time</small><b>${m.time}</b></div><div><small>Location</small><b>${esc(m.loc.replace('Meeting ',''))}</b></div></div>
-   ${m.note?`<div class="mnote">${ic('note',14)}<span>${esc(m.note)}</span></div>`:''}</div>
+   ${visibleMeetingNote(m)?`<div class="mnote">${ic('note',14)}<span>${esc(visibleMeetingNote(m))}</span></div>`:''}</div>
    ${m.dir==='in'&&m.status==='pending'?`<div class="macts"><button class="btn dg sm" style="flex:1" data-a="mtgAct" data-p="reject:${m.id}">${ic('x',16,2.2)} Reject</button><button class="btn p sm" style="flex:1" data-a="mtgAct" data-p="accept:${m.id}">${ic('check',16,2.4)} Accept</button></div>`:''}
    ${m.dir==='out'?`<div class="macts"><button class="btn g sm" data-a="confirm" data-p="delMtg:${m.id}">${ic('trash',15)} Delete</button></div>`:''}
   </div>`;
@@ -2523,7 +2586,7 @@ function exploreV(){
    <div class="bento" style="margin-top:12px">
      <button class="bx about wide press" data-a="push" data-p="about">${art(e.art)}<div class="in"><h4>About Event</h4><p>Overview, brochure, registration & Wi-Fi guide</p></div></button>
      <button class="bx spk tall press" data-a="push" data-p="speakers"><div><div class="faces">${SPEAKERS.slice(0,4).map(s=>av(s.n,34)).join('')}</div><span class="tint t-cyan">${ic('mic',19)}</span></div><div><h4>Speakers</h4><p>Profiles & sessions</p></div></button>
-     <button class="bx press" data-a="push" data-p="vote"><span class="tint t-green">${ic('vote',19)}</span><div><h4>Vote</h4><p>Event polls</p></div></button>
+     ${voteMenuVisible()?`<button class="bx press" data-a="push" data-p="vote"><span class="tint t-green">${ic('vote',19)}</span><div><h4>Vote</h4><p>${votingConfig().status==='planned'?'Voting planned':'Event polls'}</p></div></button>`:''}
      <button class="bx press" data-a="push" data-p="gallery"><span class="tint t-blue">${ic('image',19)}</span><div><h4>Photo Gallery</h4><p>By event day</p></div></button>
      <button class="bx wide press" style="flex-direction:row;align-items:center;min-height:auto;gap:14px" data-a="push" data-p="sponsors"><span class="tint t-amber">${ic('award',19)}</span><div style="flex:1"><h4>Sponsors & Partners</h4><p>Supporting organisations by category</p></div><span class="chev">${ic('right',18,2)}</span></button>
    </div>
@@ -2709,14 +2772,16 @@ function avail(day,time,loc){
   return hash(day+'|'+time+'|'+loc)%4!==0; // demo: ~25% booked by other delegates
 }
 function voteV(){
-  const v=S.vote;
+  const c=votingConfig(),v=currentVote(c);
   let body;
-  if(!S.user) body=gate('Sign in to vote','Voting is available to registered delegates.');
-  else body=`<div class="pad"><div class="qh">${esc(POLL.q)}</div>
-     ${POLL.opts.map((o,i)=>`<button class="opt ${v.sel===i?'on':''} ${v.done?'lock':''}" data-a="opt" data-p="${i}" role="radio" aria-checked="${v.sel===i}"><span class="rd"></span><span style="font-weight:600;font-size:15px;flex:1">${o}</span>${v.done&&v.sel===i?ic('check',18,2.4):''}</button>`).join('')}
+  if(c.status==='none')body='<div class="pad"><p>Voting is not available for this event.</p></div>';
+  else if(c.status==='planned')body=`<div class="pad"><div class="qh">Voting planned</div><p>${c.startsAt?esc(new Date(c.startsAt).toLocaleString()):'The voting schedule will be announced.'}</p></div>`;
+  else if(!S.user) body=gate('Sign in to vote','Voting is available to registered delegates.');
+  else body=`<div class="pad"><div class="qh">${esc(c.q)}</div>
+     ${c.opts.map((o,i)=>`<button class="opt ${v.sel===i?'on':''} ${v.done?'lock':''}" ${v.done?'disabled':''} data-a="opt" data-p="${i}" role="radio" aria-checked="${v.sel===i}"><span class="rd"></span><span style="font-weight:600;font-size:15px;flex:1">${esc(o)}</span>${v.done&&v.sel===i?ic('check',18,2.4):''}</button>`).join('')}
      ${v.done?`<div class="msg o">${ic('check',16,2.4)}<span>Your response has been saved in this preview.</span></div>`: v.err?`<div class="msg e">${ic('alert',16,2)}<span>${esc(v.err)}</span></div>`:''}</div>`;
   return `<div class="screen">${phdr('Vote')}<div class="scroll" data-k="vote"><div class="pad inner-intro"><p class="tiny">${esc(ev().short)}</p></div>${body}</div>
-   ${S.user&&!v.done?`<div class="foot"><button class="btn p" data-a="submitVote" ${v.busy?'disabled':''}>${v.busy?'<span class="spin"></span>':'Submit Vote'}</button></div>`:''}</div>`;
+   ${c.status==='live'&&S.user&&!v.done?`<div class="foot"><button class="btn p" data-a="submitVote" ${v.busy?'disabled':''}>${v.busy?'<span class="spin"></span>':'Submit Vote'}</button></div>`:''}</div>`;
 }
 function notifV(){
   const ago=t=>{const m=Math.round((Date.now()-t)/6e4); return m<1?'Just now':m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
@@ -2748,7 +2813,7 @@ function sheetView(){
   else if(t==='meeting'){ const m=S.meetings.find(x=>x.id===p); if(!m){S.sheet=null;return ''} const a=byId(ATTENDEES,m.with);
     inner=sheetShell('<h3>Meeting Details</h3>',`<div style="display:flex;gap:12px;align-items:center;margin:4px 0 14px">${av(a.n,52)}<div><div style="font-weight:700;font-size:17px">${esc(a.n)}</div><div class="tiny">${esc(a.c)} · ${esc(a.co)}</div></div></div>${stPill(m.status)}
      <div class="glist" style="margin:16px 0 0">${[['calendar','Date',DAYS[m.day].label+' · '+DAYS[m.day].dow+' '+DAYS[m.day].num],['clock','Time',m.time],['pin','Room / Table',m.loc],['inbox','Request',m.dir==='in'?'Received from delegate':'Sent by you']].map(([i,l,v])=>`<div class="gi"><span class="tint t-navy">${ic(i,17)}</span><span class="grow"><div class="s">${l}</div><div class="t" style="font-size:14px">${esc(v)}</div></span></div>`).join('')}</div>
-     ${m.note?`<div class="fl" style="margin-top:18px">Note</div><p style="font-size:14px;color:#2a3b52">${esc(m.note)}</p>`:''}`,
+     ${visibleMeetingNote(m)?`<div class="fl" style="margin-top:18px">Note</div><p style="font-size:14px;color:var(--tx)">${esc(visibleMeetingNote(m))}</p>`:''}`,
      m.dir==='in'&&m.status==='pending'?`<button class="btn dg" data-a="mtgAct" data-p="reject:${m.id}">Reject</button><button class="btn p" data-a="mtgAct" data-p="accept:${m.id}">Accept</button>`
      : m.dir==='out'?`<a class="btn g" style="text-decoration:none" href="mailto:${a.em}" data-a="mail" data-p="${a.id}">${ic('mail',17)} Email</a><button class="btn dg" data-a="confirm" data-p="delMtg:${m.id}">${ic('trash',17)} Delete</button>`:`<button class="btn g" data-a="closeSheet">Close</button>`); }
   else if(t==='addConn') inner=sheetShell('<h3>Add Connection</h3>',`<label class="search" style="margin-bottom:10px">${ic('search',18,2)}<input id="qa" data-in="qadd" placeholder="Search delegates" value="${esc(S.q.add)}" autocomplete="off"></label><div data-region="add">${addList()}</div>`);
@@ -2820,6 +2885,8 @@ function viewerView(){
 
 /* ===================================================================== ACTIONS */
 function push(n,p,anim='push'){
+  if(n==='vote'&&!voteMenuVisible()){toast('Voting is not available for this event.','info');return;}
+  if(n==='notifs')markNotificationsRead();
   if(!S.user&&(n==='vote'||n==='gallery')) return requireLogin(()=>push(n,p,anim),n==='vote'?'Vote':'Photo Gallery');
   S.stack.push({n,p});render(anim);
 }
@@ -2840,13 +2907,13 @@ function requireLogin(fn,destination){
   S.afterLogin=fn; S.login={stage:1,reg:'',code:'',err:'',busy:false,resend:0,destination:destination||'your event'};
   S.authOpen=true;S.sheet=null;S.viewer=null;render('push');
 }
-function notify(m){ S.notifs.unshift({id:'n'+Date.now(),m,t:Date.now()}); }
+function notify(m){syncLocalNotifications();S.notifs.unshift({id:'n'+Date.now()+'-'+Math.random().toString(36).slice(2,8),m,t:Date.now(),read:false});persistNotifications();}
 let resendTimer;
 const A={
  setTheme(mode){
    if(!['light','dark'].includes(mode))return;
    S.theme=mode;
-   document.documentElement.setAttribute('data-fiata-theme',mode);
+   applyAppearance(mode);
    try{localStorage.setItem('fiata-theme',mode);}catch(e){}
    render();toast(mode==='dark'?'Dark appearance enabled':'Light appearance enabled');
  },
@@ -2957,8 +3024,8 @@ const A={
      else if(k==='delMtg'){ S.meetings=S.meetings.filter(x=>x.id!==id); render(); toast('Meeting request deleted','info'); }
    }); },
  addConn(id){ S.conns.push(id); render(); toast(byId(ATTENDEES,id).n+' added to My Connection'); },
- opt(i){ S.vote.sel=+i; S.vote.err=''; render(); },
- submitVote(){ const v=S.vote; if(v.sel==null){v.err='Select an option before submitting your vote.';return render();} v.busy=true;render(); setTimeout(()=>{v.busy=false;v.done=true;render();toast('Response saved in preview');},800); },
+ opt(i){const c=votingConfig(),v=currentVote(c),n=Number(i);if(!S.user||c.status!=='live'||v.done||!Number.isInteger(n)||n<0||n>=c.opts.length)return;v.sel=n;v.err='';render();},
+ submitVote(){const c=votingConfig(),v=currentVote(c);if(!S.user||c.status!=='live'||v.done)return;if(!Number.isInteger(v.sel)||v.sel<0||v.sel>=c.opts.length){v.err='Select an option before submitting your vote.';return render();}if(!localWrite(voteStorageKey(c),{sel:v.sel})){v.err='Unable to save your response on this device.';return render();}v.done=true;render();toast('Response saved on this device');},
  cat(i){ S.openCats[i]=!S.openCats[i]; render(); },
  galMore(i){ S.galMore[i]=Math.min(GALLERY[+i].k,(S.galMore[i]||24)+24); render(); },
  view(p){ S.viewer=p.split(':').map(Number); render(); },
@@ -2975,7 +3042,7 @@ const A={
    if(r.kind==='pdf') openSheet('pdf',r.t); else toast('This resource is not available yet','info'); },
  toastInfo(m){ toast(m,'info'); },
  pref(k){ S.prefs[k]=!S.prefs[k]; render(); toast(`${k==='push'?'Notifications':'Email notifications'} ${S.prefs[k]?'on':'off'}`,'info'); },
- delNotif(id){ S.notifs=S.notifs.filter(n=>n.id!==id); render(); toast('Notification deleted','info'); },
+ delNotif(id){syncLocalNotifications();S.notifs=S.notifs.filter(n=>n.id!==id);persistNotifications();render();toast('Notification deleted','info');},
 };
 function startResend(){
   S.login.resend=30;clearInterval(resendTimer);
@@ -3134,10 +3201,10 @@ const splashT=setTimeout(()=>A.toEvents(),2200);
   };
   homeV=function(){
     const e=ev(),u=S.user;
-    const mine=u?S.meetings.slice().reverse().filter(m=>m.status!=='rejected'):[];
+    const mine=u?sortHomeMeetings(S.meetings):[];
     const meetingPreview = !u ?
       `<button class="home-meeting-row home-meeting-guest press" data-a="goNet" data-p="meetings"><span class="meeting-icon">${ic('lock',20,1.9)}</span><span class="home-meeting-copy"><strong>Sign in to view 1 × 1 meetings</strong><small>Your requests, confirmations and latest meetings</small></span><span class="more-arrow">${ic('right',19,2)}</span></button>`:
-      mine.length? `<div class="home-meetings-rail" data-k="home-meetings" data-rail="meetings" role="region" aria-label="Recent meetings, newest first">${mine.map(m=>{
+      mine.length? `<div class="home-meetings-rail" data-k="home-meetings" data-rail="meetings" role="region" aria-label="Upcoming meetings first">${mine.map(m=>{
        const person=byId(ATTENDEES,m.with),day=DAYS[m.day];
        return `<button data-slide class="home-meeting-swipe-card press" data-mid="${m.id}" data-a="homeMeeting" data-p="${m.id}" aria-label="View meeting with ${esc(person?.n||'Delegate')}">
          <div class="home-meeting-card-top">${av(person?.n||'Delegate',35)}<span class="home-meeting-card-name"><strong>${esc(person?.n||'Delegate')}</strong><small>${esc(person?.c||'')}</small></span></div>
@@ -3149,7 +3216,8 @@ const splashT=setTimeout(()=>A.toEvents(),2200);
     const menus=[
       ['about','info','About Event','Overview, brochure & registration links','push'],
       ['sponsors','award','Sponsors & Partners','Event sponsors by category','push'],
-      ['help','chat','Help','Answers to common questions','push']
+      ['help','chat','Help','Answers to common questions','push'],
+       ...(voteMenuVisible()?[['vote','vote','Vote',votingConfig().status==='planned'?'Voting planned':'Event voting is live','push']]:[])
     ];
     return tabbed(`<div class="scroll home-scroll" data-k="home">
       <div class="home-top"><div class="home-toolbar simple-home-toolbar">
@@ -3175,16 +3243,16 @@ const splashT=setTimeout(()=>A.toEvents(),2200);
              <span class="action-icon">${ic('users',23,1.9)}</span><span class="action-arrow">${ic('arrowUR',18,2)}</span>
              <span><strong>Find Delegates</strong></span>
             </button>
-            <button class="home-action-card secondary press" data-a="push" data-p="vote" aria-label="Vote">
-              <span class="action-icon">${ic('vote',23,1.9)}</span><span class="action-arrow">${ic('arrowUR',18,2)}</span>
-              <span><strong>Vote</strong></span>
+            <button class="home-action-card secondary press" data-a="tab" data-p="gallery" aria-label="Gallery">
+              <span class="action-icon">${ic('image',23,1.9)}</span><span class="action-arrow">${ic('arrowUR',18,2)}</span>
+              <span><strong>Gallery</strong></span>
             </button>
          </div>
        </section>
        <section class="home-meeting-section"><div class="home-section-head"><h2>1 × 1 Meetings</h2><button class="home-text-action" data-a="goNet" data-p="meetings">View all ${ic('right',15,2)}</button></div>
         ${u&&mine.length? meetingPreview:
           `<div style="padding:0 20px">${meetingPreview}</div>`}
-        ${u&&mine.length>1?`<div class="home-meeting-foot"><span>Swipe for more · Latest first</span><strong data-counter-rail="meetings">1 of ${mine.length}</strong></div>`:''}
+        ${u&&mine.length>1?`<div class="home-meeting-foot"><span>Swipe for more · Upcoming meetings first</span><strong data-counter-rail="meetings">1 of ${mine.length}</strong></div>`:''}
       </section>
       <section class="home-discover-section"><div class="home-section-head"><h2>Explore the event</h2></div>
         <div class="home-menu-list">${menus.map(([key,icon,title,subtitle,action])=>`<button class="home-menu-item press" data-a="${action}" data-p="${key}"><span class="home-menu-icon">${ic(icon,18,1.85)}</span><span class="home-menu-copy"><strong>${title}</strong><small>${subtitle}</small></span>${ic('right',17,2)}</button>`).join('')}</div>
@@ -3450,34 +3518,48 @@ const splashT=setTimeout(()=>A.toEvents(),2200);
   // Repeat the existing real sponsors; no invented sponsors or destinations.
   sponsorStripV=function(){
     const group=copy=>'<div class="sponsor-group">'+SOURCE_SPONSOR_LOGOS.map(l=>`<a class="source-sponsor-logo" href="${sponsorLinks[l.name]}" target="_blank" rel="noopener noreferrer" ${copy?'tabindex="-1"':''} aria-label="Visit ${esc(l.name)} website"><img draggable="false" src="${l.image}" alt="${esc(l.name)}"></a>`).join('')+'</div>';
-    return `<aside class="sponsor-dock" aria-label="Event sponsors"><span class="sponsor-dock-label">Sponsors</span><div class="sponsor-window" tabindex="0" aria-label="Sponsor logos; scroll horizontally to browse" data-k="sponsor-rail"><div class="sponsor-track">${Array.from({length:8},(_,i)=>group(i)).join('')}</div></div></aside>`;
+    return `<aside class="sponsor-dock" aria-label="Event sponsors"><span class="sponsor-dock-label">Sponsors</span><button type="button" class="sponsor-arrow" data-a="sponsorStep" data-p="-1" aria-label="Previous sponsor">${ic('left',17,2)}</button><div class="sponsor-window" tabindex="0" aria-label="Sponsor logos; scroll horizontally to browse" data-k="sponsor-rail"><div class="sponsor-track">${Array.from({length:8},(_,i)=>group(i)).join('')}</div></div><button type="button" class="sponsor-arrow" data-a="sponsorStep" data-p="1" aria-label="Next sponsor">${ic('right',17,2)}</button></aside>`;
   };
-  // Native overflow scrolling. Autoplay is cancelled for the rest of this page
-  // session as soon as a visitor manually interacts, even after lifting a finger.
-  let sponsorPaused=false, sponsorFrame=0, sponsorRail=null, sponsorLast=0, sponsorPosition=0;
+  // Keep native swipe/drag; pause during interaction and resume after six seconds.
+  let sponsorFrame=0,sponsorRail=null,sponsorLast=0,sponsorPosition=0,sponsorResumeAt=0;
+  const sponsorPointers=new Set();
   const sponsorMotion=matchMedia('(prefers-reduced-motion: reduce)');
-  function pauseSponsors(){sponsorPaused=true;if(sponsorFrame)cancelAnimationFrame(sponsorFrame);sponsorFrame=0;}
+  function pauseSponsors(){sponsorResumeAt=Date.now()+6000;}
   function startSponsorRail(){
     if(sponsorFrame)cancelAnimationFrame(sponsorFrame);sponsorFrame=0;
     sponsorRail=$app.querySelector('.sponsor-window');
-    if(!sponsorRail||sponsorPaused||sponsorMotion.matches)return;
+    if(!sponsorRail||sponsorMotion.matches)return;
     sponsorPosition=sponsorRail.scrollLeft;sponsorLast=0;
     function tick(now){
-      if(sponsorPaused||sponsorMotion.matches||!sponsorRail?.isConnected){sponsorFrame=0;return;}
+      if(sponsorMotion.matches||!sponsorRail?.isConnected){sponsorFrame=0;return;}
       const dt=sponsorLast?Math.min(50,now-sponsorLast):0;sponsorLast=now;
-      if(!document.hidden){
+      if(document.hidden||sponsorPointers.size||Date.now()<sponsorResumeAt){sponsorPosition=sponsorRail.scrollLeft;}
+      else{
         const cycle=sponsorRail.querySelector('.sponsor-group')?.offsetWidth||0;
         if(cycle>0&&sponsorRail.scrollWidth>sponsorRail.clientWidth){
-          sponsorPosition=(sponsorPosition+dt*.036)%cycle;sponsorRail.scrollLeft=Math.floor(sponsorPosition);
+          sponsorPosition=(sponsorPosition%cycle)+dt*.036;
+          sponsorRail.scrollLeft=Math.floor(sponsorPosition);
         }
       }
       sponsorFrame=requestAnimationFrame(tick);
     }
     sponsorFrame=requestAnimationFrame(tick);
   }
+  A.sponsorStep=function(p,el){
+    const rail=el?.closest('.sponsor-dock')?.querySelector('.sponsor-window');
+    if(!rail)return;pauseSponsors();
+    const cycle=rail.querySelector('.sponsor-group')?.offsetWidth||0;
+    const logos=[...rail.querySelectorAll('.source-sponsor-logo')];
+    if(!cycle||!logos.length)return;
+    const first=logos[0].offsetLeft,offsets=logos.map(l=>l.offsetLeft-first);
+    let current=rail.scrollLeft;
+    if(Number(p)<0&&current<2){rail.scrollLeft=cycle;current=rail.scrollLeft;}
+    const target=Number(p)>0?offsets.find(x=>x>current+3):offsets.slice().reverse().find(x=>x<current-3);
+    rail.scrollTo({left:target??(Number(p)>0?0:cycle),behavior:sponsorMotion.matches?'auto':'smooth'});
+  };
   let sponsorDrag=null, suppressSponsorClickUntil=0;
   document.addEventListener('pointerdown',e=>{
-    const rail=e.target.closest('.sponsor-window');if(!rail)return;pauseSponsors();
+    const rail=e.target.closest('.sponsor-window');if(!e.target.closest('.sponsor-dock'))return;pauseSponsors();sponsorPointers.add(e.pointerId);if(!rail)return;
     if(e.pointerType==='mouse'&&e.button===0)sponsorDrag={rail,id:e.pointerId,x:e.clientX,left:rail.scrollLeft,moved:false};
   },true);
   document.addEventListener('pointermove',e=>{
@@ -3488,7 +3570,7 @@ const splashT=setTimeout(()=>A.toEvents(),2200);
       e.preventDefault();
     }
   },{capture:true,passive:false});
-  function finishSponsorDrag(e){if(!sponsorDrag||e.pointerId!==sponsorDrag.id)return;if(sponsorDrag.moved)suppressSponsorClickUntil=Date.now()+350;sponsorDrag.rail.classList.remove('is-dragging');sponsorDrag=null;}
+  function finishSponsorDrag(e){if(sponsorPointers.delete(e.pointerId))pauseSponsors();if(!sponsorDrag||e.pointerId!==sponsorDrag.id)return;if(sponsorDrag.moved)suppressSponsorClickUntil=Date.now()+350;sponsorDrag.rail.classList.remove('is-dragging');sponsorDrag=null;}
   document.addEventListener('pointerup',finishSponsorDrag,true);document.addEventListener('pointercancel',finishSponsorDrag,true);
   document.addEventListener('click',e=>{if(e.target.closest('.sponsor-window')&&Date.now()<suppressSponsorClickUntil){e.preventDefault();e.stopImmediatePropagation();}},true);
   document.addEventListener('dragstart',e=>{if(e.target.closest('.sponsor-window'))e.preventDefault();});
@@ -3496,16 +3578,18 @@ const splashT=setTimeout(()=>A.toEvents(),2200);
   document.addEventListener('keydown',e=>{if(e.target.closest('.sponsor-window')&&['ArrowLeft','ArrowRight','Home','End','PageUp','PageDown',' '].includes(e.key))pauseSponsors();},true);
   document.addEventListener('focusin',e=>{if(e.target.closest('.sponsor-window'))pauseSponsors();});
   sponsorMotion.addEventListener?.('change',startSponsorRail);
+  window.addEventListener('blur',()=>{sponsorPointers.clear();sponsorDrag=null;pauseSponsors();});
   let notifAnchor=null;
   const notifButtons=()=>Array.from($app.querySelectorAll('[data-a="push"][data-p="notifs"]'));
   function badgeNotifications(){
-    notifButtons().forEach(b=>{b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded','false');
-      if(b.matches('.ibtn,.home-tool')){b.classList.add('fiata-notif-bell');if(S.notifs.length&&!b.querySelector('.fiata-notif-count'))b.insertAdjacentHTML('beforeend',`<span class="fiata-notif-count">${Math.min(S.notifs.length,99)}</span>`);}
+    const unread=S.notifs.filter(n=>!n.read).length;
+    notifButtons().forEach(b=>{b.setAttribute('aria-haspopup','dialog');b.setAttribute('aria-expanded',String(b===notifAnchor));b.querySelector('.fiata-notif-count')?.remove();
+      if(b.matches('.ibtn,.home-tool')){b.classList.add('fiata-notif-bell');if(unread)b.insertAdjacentHTML('beforeend',`<span class="fiata-notif-count">${Math.min(unread,99)}</span>`);}
     });
   }
   function closeNotif(focus=false){$app.querySelector('.fiata-notif-panel')?.remove();if(notifAnchor?.isConnected){notifAnchor.setAttribute('aria-expanded','false');if(focus)notifAnchor.focus();}notifAnchor=null;}
   function showNotif(b){
-    closeNotif();notifAnchor=b;b.setAttribute('aria-expanded','true');
+    closeNotif();markNotificationsRead();notifAnchor=b;badgeNotifications();b.setAttribute('aria-expanded','true');
     const panel=document.createElement('section');panel.className='fiata-notif-panel';panel.setAttribute('role','dialog');panel.setAttribute('aria-label','Notifications');
     const ago=t=>{const m=Math.max(0,Math.round((Date.now()-t)/60000));return m<1?'Just now':m<60?m+' min ago':m<1440?Math.floor(m/60)+' h ago':Math.floor(m/1440)+' d ago';};
     panel.innerHTML=`<div class="fiata-notif-head"><strong>Notifications</strong><span class="fiata-notif-number">${S.notifs.length}</span><button class="ibtn" data-a="notifClose" aria-label="Close notifications">${ic('x',19,2)}</button></div><div class="fiata-notif-list">${S.notifs.map(n=>`<div class="ntf"><span class="tint t-blue">${ic('bell',18)}</span><div class="grow"><p>${esc(n.m)}</p><small>${ago(n.t)}</small></div><button class="ibtn" data-a="notifRemove" data-p="${esc(n.id)}" aria-label="Delete notification">${ic('trash',16)}</button></div>`).join('')||'<p class="fiata-notif-empty">You are all caught up.</p>'}</div><div class="fiata-notif-settings"><button data-a="notifPref" data-p="push" role="switch" aria-checked="${S.prefs.push}"><span>Device alerts</span><span class="tgl ${S.prefs.push?'on':''}" aria-hidden="true"></span></button><button data-a="notifPref" data-p="email" role="switch" aria-checked="${S.prefs.email}"><span>Email notifications</span><span class="tgl ${S.prefs.email?'on':''}" aria-hidden="true"></span></button></div>`;
@@ -3518,7 +3602,7 @@ const splashT=setTimeout(()=>A.toEvents(),2200);
   const pushAction=A.push;
   A.push=function(p,el){if(p==='notifs'&&el){if(notifAnchor===el&&$app.querySelector('.fiata-notif-panel'))closeNotif(true);else showNotif(el);return;}return pushAction.call(A,p,el);};
   A.notifClose=()=>closeNotif(true);
-  A.notifRemove=function(id){S.notifs=S.notifs.filter(n=>n.id!==id);const b=notifAnchor;notifButtons().forEach(n=>n.querySelector('.fiata-notif-count')?.remove());badgeNotifications();if(b?.isConnected)showNotif(b);};
+  A.notifRemove=function(id){syncLocalNotifications();S.notifs=S.notifs.filter(n=>n.id!==id);persistNotifications();const b=notifAnchor;notifButtons().forEach(n=>n.querySelector('.fiata-notif-count')?.remove());badgeNotifications();if(b?.isConnected)showNotif(b);};
   A.notifPref=function(k,el){if(k!=='push'&&k!=='email')return;S.prefs[k]=!S.prefs[k];if(el){el.setAttribute('aria-checked',String(S.prefs[k]));el.querySelector('.tgl')?.classList.toggle('on',S.prefs[k]);}};
   document.addEventListener('pointerdown',e=>{if(notifAnchor&&!e.target.closest('.fiata-notif-panel')&&!e.target.closest('[data-a="push"][data-p="notifs"]'))closeNotif();},true);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&notifAnchor){e.stopImmediatePropagation();closeNotif(true);}},true);
